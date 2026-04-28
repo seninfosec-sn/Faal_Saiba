@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,300&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Backgrounds */
+  --color-strip:    #0F0F0F;   /* icon strip — darkest           */
+  --color-panel:    #141414;   /* left profile panel             */
+  --color-bg:       #1A1A1A;   /* main content background        */
+  --color-surface:  #222222;   /* card / section background      */
+  --color-surface2: #2C2C2C;   /* elevated / hover               */
+
+  /* Brand */
+  --color-accent:  #5EA529;    /* military green  — bars, borders  */
+  --color-yellow:  #FFF085;    /* warm yellow     — chips, icons    */
+  --color-primary: #FFFFFF;    /* white           — section titles  */
+  --color-body:    #CAD5E2;    /* cool gray-blue  — body text       */
+  --color-muted:   #666666;    /* dimmed          — secondary text  */
+
+  --font-mono: 'Space Mono', monospace;
+  --font-sans: 'DM Sans', sans-serif;
+}
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-body);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  a { text-decoration: none; color: inherit; }
+}
+
+/* ─── Glitch on profile name ───────────────────────────────── */
+@keyframes glitch {
+  0%, 82%, 100% { text-shadow: none; transform: translate(0); }
+  84%  { text-shadow: -2px 0 var(--color-yellow), 2px 0 var(--color-accent); transform: translate(-2px, 1px); }
+  87%  { text-shadow:  2px 0 var(--color-yellow),-2px 0 var(--color-accent); transform: translate( 2px,-1px); }
+  89%  { text-shadow: none; transform: translate(0); }
+  91%  { text-shadow: -1px 0 var(--color-yellow); transform: translate(1px); }
+}
+.glitch-name { animation: glitch 5s infinite; }
+
+/* ─── Blinking cursor ──────────────────────────────────────── */
+@keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0; } }
+.cursor-blink { animation: blink 1.1s step-end infinite; }

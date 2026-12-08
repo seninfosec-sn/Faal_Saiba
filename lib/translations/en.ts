@@ -159,6 +159,25 @@ export const en = {
     cvButton: 'Download résumé',
   },
 
+  cvGate: {
+    title: 'Download résumé',
+    intro: 'Enter your work e-mail address to start the download.',
+    label: 'Work e-mail address',
+    placeholder: 'firstname.lastname@company.com',
+    submit: 'Download résumé',
+    submitting: 'Checking…',
+    close: 'Close',
+    privacy: 'Your address is only used to authorise the download. It is not stored or added to any mailing list.',
+    errors: {
+      empty: 'Enter your work e-mail address.',
+      format: 'Check the format of your e-mail address.',
+      domain: 'Use the e-mail address provided by your organisation.',
+    },
+    failed: 'The download failed. Check your connection and try again.',
+    retry: 'Try again',
+    success: 'Your download has started. Thank you!',
+  },
+
   footer: {
     portfolio: 'Cybersecurity portfolio',
     location: 'Dakar, Senegal',

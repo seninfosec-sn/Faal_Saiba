@@ -50,6 +50,9 @@
     border-radius: 2px;
   }
   .on-cover :focus-visible { outline-color: var(--color-foil); }
+  /* The CV modal sits on paper even when opened from a navy section */
+  .on-cover .cv-dialog :focus-visible { outline-color: var(--color-blue); }
+  .cv-dialog input:focus-visible { outline-offset: 1px; }
 
   ::selection { background: var(--color-foil); color: var(--color-cover2); }
 }

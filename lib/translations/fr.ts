@@ -159,6 +159,25 @@ export const fr = {
     cvButton: 'Télécharger le CV',
   },
 
+  cvGate: {
+    title: 'Télécharger le CV',
+    intro: 'Indiquez votre adresse e-mail professionnelle pour lancer le téléchargement.',
+    label: 'Adresse e-mail professionnelle',
+    placeholder: 'prenom.nom@entreprise.com',
+    submit: 'Télécharger le CV',
+    submitting: 'Vérification…',
+    close: 'Fermer',
+    privacy: "Votre adresse sert uniquement à autoriser le téléchargement. Elle n'est ni conservée ni ajoutée à une liste de diffusion.",
+    errors: {
+      empty: 'Saisissez votre adresse e-mail professionnelle.',
+      format: 'Vérifiez le format de votre adresse e-mail.',
+      domain: "Utilisez l'adresse e-mail fournie par votre organisation.",
+    },
+    failed: "Le téléchargement a échoué. Vérifiez votre connexion puis réessayez.",
+    retry: 'Réessayer',
+    success: 'Le téléchargement a démarré. Merci !',
+  },
+
   footer: {
     portfolio: 'Portfolio cybersécurité',
     location: 'Dakar, Sénégal',

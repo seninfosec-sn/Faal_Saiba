@@ -4,6 +4,7 @@ import { useLanguage } from '@/context/LanguageContext'
 import { siteData } from '@/lib/data'
 import { Rosette } from './Guilloche'
 import { MailIcon, PhoneIcon, PinIcon, DownloadIcon, ArrowIcon } from './icons'
+import CvDownload from './CvDownload'
 
 const { personal } = siteData
 
@@ -69,14 +70,10 @@ export default function BackCover() {
                 <MailIcon className="w-[18px] h-[18px]" />
                 {t.contact.buttonText}
               </a>
-              <a
-                href={personal.cvUrl}
-                download
-                className="inline-flex items-center gap-2.5 rounded-full border-[1.5px] border-foil/70 text-foil px-6 py-3.5 text-[15px] font-semibold transition-colors duration-200 hover:bg-foil hover:text-cover2"
-              >
+              <CvDownload className="inline-flex items-center gap-2.5 rounded-full border-[1.5px] border-foil/70 text-foil px-6 py-3.5 text-[15px] font-semibold transition-colors duration-200 hover:bg-foil hover:text-cover2">
                 <DownloadIcon className="w-[18px] h-[18px]" />
                 {t.contact.cvButton}
-              </a>
+              </CvDownload>
             </div>
           </div>
         </div>

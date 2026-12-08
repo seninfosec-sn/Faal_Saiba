@@ -6,7 +6,7 @@ export const siteData = {
     email: 'faalsaiba@gmail.com',
     phone: '+221 77 435 09 17',
     location: 'Dakar, Sénégal',
-    cvUrl: '/cv-faal-saiba.pdf',
+    cvUrl: '/api/cv',
     description:
       "+10 ans d'expérience en IT et cybersécurité dans des organisations internationales (ONU, OACI). Spécialisée en gouvernance des risques, audit NIST, et défense des infrastructures critiques sur 3 continents.",
     stats: [

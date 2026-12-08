@@ -7,6 +7,7 @@ import { en } from '@/lib/translations/en'
 import { siteData } from '@/lib/data'
 import { Rosette, WaveBand } from './Guilloche'
 import { MailIcon, DownloadIcon } from './icons'
+import CvDownload from './CvDownload'
 
 const { personal } = siteData
 
@@ -119,14 +120,10 @@ export default function BioPage() {
                   <MailIcon className="w-[18px] h-[18px]" />
                   {t.bio.contactButton}
                 </a>
-                <a
-                  href={personal.cvUrl}
-                  download
-                  className="inline-flex items-center gap-2.5 rounded-full border-[1.5px] border-ink px-6 py-3.5 text-[15px] font-semibold transition-colors duration-200 hover:bg-ink hover:text-paper"
-                >
+                <CvDownload className="inline-flex items-center gap-2.5 rounded-full border-[1.5px] border-ink px-6 py-3.5 text-[15px] font-semibold transition-colors duration-200 hover:bg-ink hover:text-paper">
                   <DownloadIcon className="w-[18px] h-[18px]" />
                   {t.bio.cvButton}
-                </a>
+                </CvDownload>
               </div>
             </div>
           </div>

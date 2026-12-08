@@ -1,41 +1,46 @@
 export const en = {
-  profile: {
-    tagline: 'Aspiring Cyber Security Professional',
-    chips: ['GRC', 'SOC', 'NIST', 'IAM', 'UN/ICAO'],
-    contactButton: 'Contact',
-    cvButton: 'Download Resume',
+  meta: {
+    documentTitle: 'Professional passport',
+    skip: 'Skip to content',
   },
 
   nav: {
-    about: 'About',
-    experience: 'Experience',
-    projects: 'Projects',
-    certifications: 'Certifications',
+    about: 'Profile',
+    experience: 'Missions',
+    projects: 'Case files',
+    certifications: 'Credentials',
     contact: 'Contact',
+    langLabel: 'Site language',
+  },
+
+  bio: {
+    profession: 'Cybersecurity & GRC',
+    fields: {
+      specialities: { label: 'Specialities', value: 'ISO 27001 · Business Continuity · IAM' },
+      education: { label: 'Education', value: 'IS Audit & AI Governance — Executive Master, Paris Dauphine-PSL' },
+      experience: { label: 'Experience', value: '10+ yrs ICT — AFCAC · ICAO · UNHCR' },
+      base: { label: 'Base', value: 'Dakar, Senegal · internationally mobile' },
+      languages: { label: 'Languages', value: 'English · Français' },
+      status: { label: 'Status', value: 'Open to opportunities' },
+    },
+    contactButton: 'Get in touch',
+    cvButton: 'Download résumé',
+    photoAlt: 'Portrait of Faal Saiba',
   },
 
   about: {
-    sectionTitle: 'About Me',
+    sectionTitle: 'Profile',
     paragraphs: [
       "A cybersecurity professional with dual expertise in <strong>technical and GRC</strong> domains, I design and deploy security frameworks tailored to complex international environments — from field operations to UN headquarters.",
       "My trajectory — from network maintenance in 2007 to an ongoing Master's at Paris Dauphine-PSL — reflects a deliberate progression toward <strong>the strategic challenges of cybersecurity</strong>: NIST auditing, risk management, AI, and information systems governance.",
       "I thrive where security meets operational complexity: multi-site systems, cross-disciplinary teams, high-availability environments.",
     ],
-    info: {
-      email: 'Email',
-      phone: 'Phone',
-      location: 'Location',
-      experience: 'Experience',
-      availability: 'Availability',
-      experienceValue: '10+ years in IT & Cybersecurity',
-      availabilityValue: 'Open to opportunities',
-    },
     skills: {
-      sectionTitle: 'My Skills',
+      sectionTitle: 'Endorsements',
       categories: [
         {
           name: 'GRC & Audit',
-          tags: ['NIST CSF', 'NIST AI RMF', 'Risk Management', 'IAM', 'DLP', 'Incident Response'],
+          tags: ['ISO 27001', 'Business Continuity', 'NIST CSF', 'NIST AI RMF', 'Risk Management', 'IAM', 'DLP', 'Incident Response'],
         },
         {
           name: 'Technical',
@@ -50,11 +55,14 @@ export const en = {
   },
 
   experience: {
-    sectionTitle: 'My Experience',
+    sectionTitle: 'Missions',
+    entryLabel: 'Entry',
     jobs: [
       {
+        code: 'AFCAC',
+        place: 'Dakar',
         title: 'ICT Associate — Networks, Systems & Security',
-        org: 'CAFAC · African Civil Aviation Commission',
+        org: 'AFCAC · African Civil Aviation Commission',
         date: '2023 – Present',
         achievements: [
           'Deployed and administered <strong>pfSense firewalls</strong> with real-time monitoring via ntopng — reducing undetected network incidents',
@@ -64,6 +72,8 @@ export const en = {
         ],
       },
       {
+        code: 'ICAO',
+        place: 'Dakar',
         title: 'ICT Associate — Networks, Systems & Security',
         org: 'ICAO · WACAF Regional Office, Dakar',
         date: 'Nov 2022 – Aug 2023',
@@ -74,6 +84,8 @@ export const en = {
         ],
       },
       {
+        code: 'CCDOC',
+        place: 'SOC',
         title: 'Junior Cyber Security Analyst',
         org: 'CCDOC · Colombe Cyber Defense Operations Center',
         date: 'Oct 2022 – Nov 2022',
@@ -84,6 +96,8 @@ export const en = {
         ],
       },
       {
+        code: 'UNHCR',
+        place: 'Chad',
         title: 'IT & Security Lead — Sub-delegation',
         org: 'UNHCR · United Nations Refugee Agency, Chad',
         date: 'May 2017 – Jul 2023',
@@ -98,28 +112,30 @@ export const en = {
   },
 
   projects: {
-    sectionTitle: 'My Projects',
+    sectionTitle: 'Case files',
+    folderLabel: 'File',
+    outcomeLabel: 'Outcome',
     items: [
       {
-        icon: '⬡',
+        ref: 'NIST CSF',
         name: 'NIST CSF Assessment — Enterprise Wide',
         description: "Conducted a comprehensive cybersecurity maturity evaluation of an organization using the NIST Cybersecurity Framework, as part of the Dauphine-PSL Master's program.",
         impact: 'Risk mapping + prioritized remediation roadmap',
       },
       {
-        icon: '◈',
+        ref: 'AI RMF',
         name: 'AI Audit — NIST AI RMF',
         description: 'Audit of artificial intelligence systems using the NIST AI Risk Management Framework, evaluating governance, bias, and data-related risks.',
         impact: 'AI governance framework delivered with operational recommendations',
       },
       {
-        icon: '◎',
+        ref: 'SIEM',
         name: 'SIEM Deployment — Elastic Stack',
         description: 'Installation and configuration of an Elasticsearch/Kibana stack on Ubuntu server for log centralization and real-time anomaly detection.',
         impact: 'Unified visibility of security events in production',
       },
       {
-        icon: '◻',
+        ref: 'UNHCR',
         name: 'UNHCR Chad Infrastructure Security',
         description: 'Deployment and security of complete network infrastructure (VSAT, firewalls, servers) for a UN sub-delegation in a constrained humanitarian environment.',
         impact: '100+ users secured · 5-person IT team managed',
@@ -128,24 +144,23 @@ export const en = {
   },
 
   certifications: {
-    sectionTitle: 'Certifications & Education',
+    sectionTitle: 'Credentials',
     certified: 'Certified',
   },
 
   contact: {
-    sectionTitle: 'Contact Me',
-    intro: 'Open to cybersecurity opportunities — GRC, information systems audit, infrastructure security, or SOC roles. International mobility from Dakar.',
+    sectionTitle: 'Open to new missions',
+    intro: 'Cybersecurity opportunities — GRC, information systems audit, infrastructure security, or SOC roles. International mobility from Dakar.',
     labels: { email: 'Email', phone: 'Phone', location: 'Location' },
     locationFull: 'Dakar, Senegal · International mobility',
-    availabilityLabel: 'Availability:',
-    statusPrefix: 'Open to',
-    statusAccent: 'new opportunities',
+    rolesLabel: 'Target roles',
     roles: ['GRC & Information Systems Audit', 'Infrastructure Security', 'SOC Analyst'],
-    buttonText: 'Send a message →',
+    buttonText: 'Send a message',
+    cvButton: 'Download résumé',
   },
 
   footer: {
-    portfolio: 'Cybersecurity Portfolio',
+    portfolio: 'Cybersecurity portfolio',
     location: 'Dakar, Senegal',
   },
 } as const

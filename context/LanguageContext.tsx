@@ -11,6 +11,7 @@ interface LanguageContextType {
   lang: Lang
   t: Translations
   toggle: () => void
+  setLanguage: (l: Lang) => void
 }
 
 const LanguageContext = createContext<LanguageContextType | null>(null)
@@ -20,18 +21,26 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
   /* Restore saved preference on mount */
   useEffect(() => {
-    const saved = localStorage.getItem('portfolio-lang') as Lang | null
-    if (saved === 'fr' || saved === 'en') setLang(saved)
+    try {
+      const saved = localStorage.getItem('portfolio-lang')
+      if (saved === 'fr' || saved === 'en') setLang(saved)
+    } catch {}
   }, [])
 
-  const toggle = () => {
-    const next: Lang = lang === 'fr' ? 'en' : 'fr'
+  /* Keep <html lang> in sync for screen readers and hyphenation */
+  useEffect(() => {
+    document.documentElement.lang = lang
+  }, [lang])
+
+  const setLanguage = (next: Lang) => {
     setLang(next)
-    localStorage.setItem('portfolio-lang', next)
+    try { localStorage.setItem('portfolio-lang', next) } catch {}
   }
 
+  const toggle = () => setLanguage(lang === 'fr' ? 'en' : 'fr')
+
   return (
-    <LanguageContext.Provider value={{ lang, t: lang === 'fr' ? fr : en, toggle }}>
+    <LanguageContext.Provider value={{ lang, t: lang === 'fr' ? fr : en, toggle, setLanguage }}>
       {children}
     </LanguageContext.Provider>
   )

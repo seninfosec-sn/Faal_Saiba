@@ -1,0 +1,6 @@
+.agents
+.claude
+.codex
+tests
+playwright-report
+test-results
